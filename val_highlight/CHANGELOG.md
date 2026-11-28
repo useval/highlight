@@ -1,7 +1,3 @@
-## Unreleased
-
-* Package links point to useval.ai: homepage, documentation and README links.
-
 ## 1.0.0
 
 The API is now stable: from here on, breaking changes only come with a new
@@ -64,6 +60,8 @@ To keep that time linear, a few patterns are a little stricter:
 * YAML keys in `{flow, mappings}` cannot contain `[]{},`, as YAML requires.
 * A function name directly after `$` (`$name(`) is no longer marked as a
   call in C-like languages.
+
+Package links point to useval.ai: homepage, documentation and README links.
 
 ## 0.1.1
 

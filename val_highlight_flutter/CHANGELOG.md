@@ -1,7 +1,3 @@
-## Unreleased
-
-* Package links point to useval.ai: homepage, documentation and README links.
-
 ## 1.0.0
 
 The API is now stable: from here on, breaking changes only come with a new
@@ -50,6 +46,10 @@ and after code.
   being dropped.
 * `CodeField.defaultShortcuts` returns the same map each time, so a
   rebuild no longer rebinds the shortcuts.
+
+### Changed
+
+* Package links point to useval.ai: homepage, documentation and README links.
 
 ## 0.1.2
 

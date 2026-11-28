@@ -61,6 +61,8 @@ To keep that time linear, a few patterns are a little stricter:
 * A function name directly after `$` (`$name(`) is no longer marked as a
   call in C-like languages.
 
+Package links point to useval.ai: homepage, documentation and README links.
+
 ## 0.1.1
 
 ### Added

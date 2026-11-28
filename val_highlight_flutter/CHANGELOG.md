@@ -47,6 +47,10 @@ and after code.
 * `CodeField.defaultShortcuts` returns the same map each time, so a
   rebuild no longer rebinds the shortcuts.
 
+### Changed
+
+* Package links point to useval.ai: homepage, documentation and README links.
+
 ## 0.1.2
 
 * Migrated from `package:flutter/material.dart` to `material_ui`.

@@ -156,7 +156,7 @@ fvm flutter pub publish
 Publish `val_highlight` before `val_highlight_flutter`, which depends on it.
 Then, on pub.dev, for each package:
 
-1. **Admin → Transfer to publisher** → `useval.io`.
+1. **Admin → Transfer to publisher** → `useval.ai`.
 2. **Admin → Automated publishing** → enable publishing from GitHub Actions,
    with repository `useval/highlight` and tag pattern
    `<package>-v{{version}}`.

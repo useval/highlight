@@ -1,3 +1,7 @@
+## Unreleased
+
+* Package links point to useval.ai: homepage, documentation and README links.
+
 ## 1.0.0
 
 The API is now stable: from here on, breaking changes only come with a new

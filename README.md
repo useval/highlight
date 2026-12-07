@@ -76,7 +76,7 @@ about 0.4 ms. Frame timings for scrolling and typing in Flutter are in the
 ## 🛠️ Development
 
 This repository is a [pub workspace](https://dart.dev/tools/pub/workspaces).
-The Flutter version is pinned in `.fvmrc` (3.44.2), and the `justfile` runs
+The Flutter version is pinned in `.fvmrc` (3.50.0), and the `justfile` runs
 everything through [FVM](https://fvm.app):
 
 ```sh
@@ -90,12 +90,6 @@ just bench            # benchmark
 ```
 
 Run `just` with no arguments to list every command.
-
-**Note:** with Xcode 27, Flutter 3.44.2 (the pinned version) fails to build
-for iOS, and to build macOS apps in profile or release mode, such as the
-frame benchmark. Its architecture check rejects Xcode 27's `lipo` output.
-Flutter 3.47 builds both. Web, Android and macOS debug builds work with the
-pin.
 
 ## Built by Val
 
